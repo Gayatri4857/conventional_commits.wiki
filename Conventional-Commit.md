@@ -5,7 +5,7 @@
 
 I Learn about Commit conventions provide a structured and standardised way to document changes that also contain the structural elements like fix, feat etc. and also seven rules.
 
-# **Why these rules and conventions important to follows : **
+#  **Why these rules and conventions important to follows : **
 ## **Importance of Conventions : **
 1. Helps Conventional commit to Automatically generate CHANGELOGs.
 2. Communicating the nature of changes to teammates, the public, and other stakeholders.
