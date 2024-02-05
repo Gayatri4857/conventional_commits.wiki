@@ -45,9 +45,9 @@ BREAKING CHANGE: a commit that has a footer BREAKING CHANGE:, or appends a ! aft
 The seven of Git commit Message : 
 
 Separate Subject from body with a blank line.
-Limit the subject line to 50 characters.
-Capitalise the subject line
-Do not end the subject line with a period
-Use the imperative mood in the subject line.
-Wrap the body at 72 characters
-Use the body to explain what and why vs. how.
+1. Limit the subject line to 50 characters.
+2. Capitalise the subject line
+3. Do not end the subject line with a period
+4. Use the imperative mood in the subject line.
+5. Wrap the body at 72 characters
+6. Use the body to explain what and why vs. how.
