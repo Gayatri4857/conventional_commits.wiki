@@ -1,7 +1,6 @@
-# **First Day Learning of Internship**
+# **Conventional Commit**
 ***
 
-# **Conventional Commit**
 
 I Learn about Commit conventions provide a structured and standardised way to document changes that also contain the structural elements like fix, feat etc. and also seven rules.
 
