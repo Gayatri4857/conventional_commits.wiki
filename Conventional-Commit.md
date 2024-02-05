@@ -21,7 +21,6 @@ I Learn about Commit conventions provide a structured and standardised way to do
 
 # **What I Learn Through this Task:**
 
-
 The commit message should be structured as follows:
 
 <type>[optional scope]: <description>
@@ -29,25 +28,25 @@ The commit message should be structured as follows:
 [optional footer(s)]
 
 Here's a brief explanation of each part:
-<type>: Describes the purpose of the commit (e.g., feat, fix, docs, style).
-[optional scope]: Specifies the module, component, or area of the project affected
-<description>: A concise and clear description of the change.
-[optional body]: Additional details about the commit. It's optional and can provide more context.
-[optional footer(s)]: Additional information, such as references to issues, breaking changes, or any other relevant notes. Multiple footers can be used.
+1. <type>: Describes the purpose of the commit (e.g., feat, fix, docs, style).
+2. [optional scope]: Specifies the module, component, or area of the project affected
+3. <description>: A concise and clear description of the change.
+4. [optional body]: Additional details about the commit. It's optional and can provide more context.
+5. [optional footer(s)]: Additional information, such as references to issues, breaking changes, or any other relevant notes. Multiple footers can be used.
 
 The commit contains the following structural elements: 
 
-Fix:  a commit of the type fix patches a bug in your codebase.
-feat :  a commit of the type feat introduces a new feature to the codebase.
-It also contains other than that i.e build:, chore:, ci:, docs:, style:, refactor:, perf:, test: and others.
-BREAKING CHANGE: a commit that has a footer BREAKING CHANGE:, or appends a ! after the type/scope.
+1. Fix:  a commit of the type fix patches a bug in your codebase.
+2. feat :  a commit of the type feat introduces a new feature to the codebase.
+3. It also contains other than that i.e build:, chore:, ci:, docs:, style:, refactor:, perf:, test: and others.
+4. BREAKING CHANGE: a commit that has a footer BREAKING CHANGE:, or appends a ! after the type/scope.
 
 The seven of Git commit Message : 
 
-Separate Subject from body with a blank line.
-1. Limit the subject line to 50 characters.
-2. Capitalise the subject line
-3. Do not end the subject line with a period
-4. Use the imperative mood in the subject line.
-5. Wrap the body at 72 characters
-6. Use the body to explain what and why vs. how.
+1. Separate Subject from body with a blank line.
+2. Limit the subject line to 50 characters.
+3. Capitalise the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line.
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how.
