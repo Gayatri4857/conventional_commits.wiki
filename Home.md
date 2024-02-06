@@ -52,6 +52,7 @@ Ans : The git branch command can be used to create a new branch. When you want t
       branch new_branch . Once created you can then use git checkout new_branch to switch to that branch.
 ### 4. Git Merging:
 1. What is a merge conflict, and how do you resolve it in Git?
+
 Ans : Conflicts generally arise when two people have changed the same lines in a file, or if one developer deleted a file while another developer was 
       modifying it. In these cases, If there are conflicting changes between the branches, Git will prompt you to resolve the conflicts manually. After 
       resolving conflicts, you need to add the changes and complete the merge.
