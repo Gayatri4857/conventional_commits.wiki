@@ -32,6 +32,8 @@ Push the changes into the repository.
 Descriptive: The name should be descriptive and concise, ideally reflecting the work done on the branch
 ## 4. Feature branch concepts:
 In Git, a feature is an attribute or characteristic that adds value to the product. It could be a new feature, an improvement of existing features, bug fixes, or any other changes. A feature branch is a type of branch in Git typically used to develop new features for the software.
+![image](https://github.com/Gayatri4857/conventional_commits/assets/146978849/bf506a3f-d3d3-4eda-a1e5-948949c53748)
+
 ## 5. Questions asked in Interview on the above concepts are : 
 ### a. Git Commit Conventions:
  1. What are the seven rules of a great Git commit message?
