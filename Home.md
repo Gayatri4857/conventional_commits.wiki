@@ -30,8 +30,9 @@ Descriptive: The name should be descriptive and concise, ideally reflecting the 
 ## 4. Feature branch concepts:
 In Git, a feature is an attribute or characteristic that adds value to the product. It could be a new feature, an improvement of existing features, bug fixes, or any other changes. A feature branch is a type of branch in Git typically used to develop new features for the software.
 ## 5. Questions asked in Interview on the above concepts are : 
-### Git Commit Conventions:
+### a. Git Commit Conventions:
  1. What are the seven rules of a great Git commit message?
+
 Ans :  1.Separate Subject from body with a blank line.
        2. Limit the subject line to 50 characters.
        3. Capitalise the subject line
@@ -41,16 +42,19 @@ Ans :  1.Separate Subject from body with a blank line.
        7. Use the body to explain what and why vs. how.
 ### b.Git Conventions:
 1. Explain the importance of Git conventions in a collaborative development environment.
+
  Ans : The Git version control system is a collaborative development of code management that uses the elements of a distributed source code repository. 
        It enhances the tracking mechanism and upholds the integrity of the source code in its original form.
-### 3. Git Branching:
+### c. Git Branching:
 1. Describe the purpose of branches in Git and why they are essential.
+
  Ans : In Git, branches are a part of your everyday development process. Git branches are effectively a pointer to a snapshot of your changes. When you 
        want to add a new feature or fix a bug—no matter how big or how small—you spawn a new branch to encapsulate your changes.
 2. How do you create a new branch in Git?
+
 Ans : The git branch command can be used to create a new branch. When you want to start a new feature, you create a new branch off main using git 
       branch new_branch . Once created you can then use git checkout new_branch to switch to that branch.
-### 4. Git Merging:
+### d. Git Merging:
 1. What is a merge conflict, and how do you resolve it in Git?
 
 Ans : Conflicts generally arise when two people have changed the same lines in a file, or if one developer deleted a file while another developer was 
