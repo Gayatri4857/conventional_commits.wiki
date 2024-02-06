@@ -17,7 +17,7 @@ By using this command we can create the second branch needed.
 4. git push -u origin new_branch: 
 By using this command we can push this branch to our repository
 By this we can create a new branch and also we can add the code in that branch.
-     ###  Commands for creating merging new branch into main branch : 
+### Commands for creating merging new branch into main branch : 
 1. git pull origin main: 
 It pulls the latest changes from git.
 2. git merge new_branch:
