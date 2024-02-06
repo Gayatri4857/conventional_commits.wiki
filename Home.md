@@ -1,5 +1,8 @@
 # Understand Git branch, pull/merge request
 I learned about git branches,created a few branches on my GitHub,and also merged the code of the newly created branch to the main branch.
+
+![image](https://github.com/Gayatri4857/conventional_commits/assets/146978849/42b84c71-a25f-42fe-8c16-fc1659d9f61d)
+
 ## 1.What is Git Branch:
 In Git, branches are a part of your everyday development process. Git branches are effectively a pointer to a snapshot of your changes.
 In Git, a branch is a pointer to one specific commit.
@@ -50,6 +53,7 @@ Ans :  1.Separate Subject from body with a blank line.
 
  Ans : In Git, branches are a part of your everyday development process. Git branches are effectively a pointer to a snapshot of your changes. When you 
        want to add a new feature or fix a bug—no matter how big or how small—you spawn a new branch to encapsulate your changes.
+
 2. How do you create a new branch in Git?
 
 Ans : The git branch command can be used to create a new branch. When you want to start a new feature, you create a new branch off main using git 
